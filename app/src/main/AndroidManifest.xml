@@ -82,6 +82,7 @@
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:largeHeap="true"
+        android:memtagMode="async"
         android:resizeableActivity="true"
         android:supportsRtl="true"
         android:theme="@style/TextSecure.LightTheme">
